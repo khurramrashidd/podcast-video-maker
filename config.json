@@ -1,0 +1,21 @@
+{
+  "show_name": "Your Podcast",
+  "show_name_under_logo": true,
+  "logo": "assets/logo_placeholder.png",
+  "logo_remove_white_background": false,
+  "episode_label": "EPISODE",
+  "number_digits": 3,
+  "decorations": true,
+  "colors": {
+    "title": "#14284B",
+    "episode": "#1B4F8F",
+    "accent": "#F2A91E",
+    "pill_text": "#14284B",
+    "show_name": "#14284B",
+    "background_center": "#FFFFFF",
+    "background_edge": "#E3EDF8",
+    "decor_1": "#1B4F8F",
+    "decor_2": "#F2A91E",
+    "waveform": "#F2A91E"
+  }
+}
